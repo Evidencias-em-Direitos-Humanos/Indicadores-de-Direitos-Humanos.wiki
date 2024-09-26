@@ -1,0 +1,3 @@
+Indicador 1 - Número Total de Pessoas em Situação de Rua no Brasil
+Fórmula: Contagem total de registros no Cadastro Único onde a condição de situação de rua é afirmada.
+Fonte: Cadastro Único.
